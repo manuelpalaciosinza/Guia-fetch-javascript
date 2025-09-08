@@ -1,0 +1,19 @@
+{
+  "usuarios": [
+    {
+      "id": "7143",
+      "nombre": "Manuel Palacios",
+      "email": "manuelpalaciosinza@gmail.com"
+    },
+    {
+      "id": "a214",
+      "nombre": "sdadsadas",
+      "email": "manuelpalaciosinza@gmail.com"
+    },
+    {
+      "id": "9bb9",
+      "nombre": "Generic H2 (Embedded)",
+      "email": "manuelpalaciosinza@gmail.com"
+    }
+  ]
+}
